@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://www.bisarhasan.com">Website</a> ·
   <a href="https://www.linkedin.com/in/bisarhasan">LinkedIn</a> ·
-  <a href="mailto:bisar1000@gmail.com">Email</a>
+  <a href="https://calendly.com/bisar/intro-call">Book a call</a>
 </p>
 
 ---
@@ -80,5 +80,5 @@ Production and client work in private and company repos, described at a high lev
   <a href="https://www.bisarhasan.com"><img src="https://img.shields.io/badge/Website-bisarhasan.com-111?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/bisarhasan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://x.com/bisarulhasan"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white"></a>
-  <a href="mailto:bisar1000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://calendly.com/bisar/intro-call"><img src="https://img.shields.io/badge/Book_a_call-Calendly-006BFF?style=flat-square&logo=calendly&logoColor=white"></a>
 </p>
